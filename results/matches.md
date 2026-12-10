@@ -1,5 +1,11 @@
 # Matches against Stockfish 19
 
+The locally trained 90M-position **366K, 704K, 876K and 942K models** were tested on 2026-12-10
+over 600 games each. Their estimated Stockfish-scale ratings were **1954, 2020, 2045 and 2079**.
+See the [CUDA comparison report](matches_cuda_90m_2026-12-10/README.md) for scores,
+uncertainty, verification, settings and all 2,400 PGN game records. The historical results
+below use different checkpoints and hardware.
+
 Settings: `UCI_LimitStrength` at the listed `UCI_Elo`, 50 ms per move, 1 thread, 16 MB hash.
 The model plays its top legal move (no search), sampling its first 8 plies at temperature 0.5
 for opening variety, with the repetition filter on (`--avoid-repetition`). Colours alternate,

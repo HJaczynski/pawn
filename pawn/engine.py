@@ -1,7 +1,7 @@
 """Batched move selection with legal-move masking (no search)."""
 
 import chess
-import mlx.core as mx
+import torch
 import numpy as np
 
 from pawn.board import encode_fen, uci_to_idx
@@ -29,13 +29,16 @@ class Engine:
         self.model = model
         self.batch = batch
 
+    @torch.inference_mode()
     def logits(self, boards: list[chess.Board]):
         pieces, aux, flips = encode_boards(boards)
         pol, val = [], []
         for i in range(0, len(boards), self.batch):
-            p, v = self.model(mx.array(pieces[i : i + self.batch]), mx.array(aux[i : i + self.batch]))
-            pol.append(np.array(p.astype(mx.float32)))
-            val.append(np.array(mx.sigmoid(v.astype(mx.float32))))
+            device = next(self.model.parameters()).device
+            p, v = self.model(torch.as_tensor(pieces[i : i + self.batch], device=device, dtype=torch.long),
+                              torch.as_tensor(aux[i : i + self.batch], device=device, dtype=torch.long))
+            pol.append(p.float().cpu().numpy())
+            val.append(v.float().sigmoid().cpu().numpy())
         return np.concatenate(pol), np.concatenate(val), flips
 
     def best_moves(self, boards: list[chess.Board], temperature: float = 0.0, rng=None, avoid_repetition=False):
