@@ -1,0 +1,94 @@
+[
+  {
+    "model": "combo_shared4",
+    "parameters": 366036,
+    "games_verified": 600,
+    "wins": 245,
+    "draws": 173,
+    "losses": 182,
+    "score": 0.5525,
+    "stockfish_elo": 1954,
+    "score_ci95": [
+      0.52,
+      0.5841666666666666
+    ],
+    "stockfish_elo_ci95": [
+      1920.5901924643833,
+      1987.0961515305844
+    ],
+    "ci_method": "20000 stratified game bootstraps; assumes independent games; excludes systematic protocol error",
+    "elapsed_seconds": 452.85900000005495,
+    "all_moves_legal": true,
+    "pgn_matches_json": true,
+    "weights_unchanged": true
+  },
+  {
+    "model": "combo",
+    "parameters": 703636,
+    "games_verified": 600,
+    "wins": 285,
+    "draws": 169,
+    "losses": 146,
+    "score": 0.6158333333333333,
+    "stockfish_elo": 2020,
+    "score_ci95": [
+      0.5841666666666666,
+      0.6466666666666666
+    ],
+    "stockfish_elo_ci95": [
+      1987.0961515305844,
+      2053.5200604522656
+    ],
+    "ci_method": "20000 stratified game bootstraps; assumes independent games; excludes systematic protocol error",
+    "elapsed_seconds": 456.3279999999795,
+    "all_moves_legal": true,
+    "pgn_matches_json": true,
+    "weights_unchanged": true
+  },
+  {
+    "model": "relative",
+    "parameters": 876250,
+    "games_verified": 600,
+    "wins": 295,
+    "draws": 176,
+    "losses": 129,
+    "score": 0.6383333333333333,
+    "stockfish_elo": 2045,
+    "score_ci95": [
+      0.6075,
+      0.6691666666666667
+    ],
+    "stockfish_elo_ci95": [
+      2011.630557040434,
+      2078.115714126049
+    ],
+    "ci_method": "20000 stratified game bootstraps; assumes independent games; excludes systematic protocol error",
+    "elapsed_seconds": 456.0929999999935,
+    "all_moves_legal": true,
+    "pgn_matches_json": true,
+    "weights_unchanged": true
+  },
+  {
+    "model": "pawn1m_90m",
+    "parameters": 942057,
+    "games_verified": 600,
+    "wins": 328,
+    "draws": 148,
+    "losses": 124,
+    "score": 0.67,
+    "stockfish_elo": 2079,
+    "score_ci95": [
+      0.6391666666666667,
+      0.7008333333333333
+    ],
+    "stockfish_elo_ci95": [
+      2045.4162992956542,
+      2113.6086715387382
+    ],
+    "ci_method": "20000 stratified game bootstraps; assumes independent games; excludes systematic protocol error",
+    "elapsed_seconds": 447.43699999991804,
+    "all_moves_legal": true,
+    "pgn_matches_json": true,
+    "weights_unchanged": true
+  }
+]

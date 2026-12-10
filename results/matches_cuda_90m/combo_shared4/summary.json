@@ -1,0 +1,102 @@
+{
+  "checkpoint": "checkpoints/ablations_cuda_90m/combo_shared4",
+  "parameters": 366036,
+  "weights_sha256": "a8d47cd3ed10cc850a3279f1882c6380b64f4209b26eb932147fa82c1c019889",
+  "config": {
+    "dim": 96,
+    "layers": 8,
+    "heads": 4,
+    "mlp_mult": 1.3333333333333333,
+    "gab": true,
+    "gab_pool": 4,
+    "gab_hidden": 32,
+    "gab_templates": 16,
+    "policy_dim": 32,
+    "value_dim": 2,
+    "gab_relative": true,
+    "unique_layers": 4
+  },
+  "stockfish": {
+    "name": "Stockfish 19",
+    "author": "the Stockfish developers (see AUTHORS file)"
+  },
+  "started_utc": "2026-12-10T18:48:25.476728+00:00",
+  "stockfish_sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+  "runner_sha256": "6904e5a224baa294b52cee14c0af5a543845fb9de70bdddd6c52d09e7b295606",
+  "settings": {
+    "checkpoint": [
+      "checkpoints/ablations_cuda_90m/combo_shared4",
+      "checkpoints/ablations_cuda_90m/combo",
+      "checkpoints/ablations_cuda_90m/relative"
+    ],
+    "levels": [
+      1600,
+      1900,
+      2200
+    ],
+    "games": 200,
+    "movetime": 0.05,
+    "open_plies": 8,
+    "temp": 0.5,
+    "avoid_repetition": true,
+    "stockfish": "data/stockfish/sf19/stockfish/stockfish-windows-x86-64-universal.exe",
+    "workers": 8,
+    "device": "cuda",
+    "precision": "float32",
+    "seed": 0,
+    "max_plies": 400,
+    "output": "results\\matches_cuda_90m_2026-12-10",
+    "threads": 1,
+    "hash_mb": 16,
+    "device_resolved": "cuda:0",
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti"
+  },
+  "levels": [
+    {
+      "elo": 1600,
+      "wins": 124,
+      "draws": 38,
+      "losses": 38,
+      "score": 0.715,
+      "performance_elo": 1759.7844727170282,
+      "draw_reasons": {
+        "stalemate": 5,
+        "threefold_repetition": 29,
+        "insufficient_material": 2,
+        "fifty_moves": 2
+      }
+    },
+    {
+      "elo": 1900,
+      "wins": 77,
+      "draws": 57,
+      "losses": 66,
+      "score": 0.5275,
+      "performance_elo": 1919.1282604497794,
+      "draw_reasons": {
+        "threefold_repetition": 39,
+        "stalemate": 15,
+        "insufficient_material": 2,
+        "fifty_moves": 1
+      }
+    },
+    {
+      "elo": 2200,
+      "wins": 44,
+      "draws": 78,
+      "losses": 78,
+      "score": 0.415,
+      "performance_elo": 2140.356892251965,
+      "draw_reasons": {
+        "threefold_repetition": 62,
+        "stalemate": 10,
+        "insufficient_material": 5,
+        "fifty_moves": 1
+      }
+    }
+  ],
+  "complete": true,
+  "elapsed_seconds": 452.85900000005495,
+  "estimated_stockfish_elo": 1954
+}

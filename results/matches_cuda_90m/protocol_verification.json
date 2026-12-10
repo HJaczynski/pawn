@@ -1,0 +1,33 @@
+{
+  "models": [
+    "checkpoints/ablations_cuda_90m/combo_shared4",
+    "checkpoints/ablations_cuda_90m/combo",
+    "checkpoints/ablations_cuda_90m/relative",
+    "checkpoints/pawn1m_90m"
+  ],
+  "settings_match": true,
+  "settings_checked": {
+    "levels": [
+      1600,
+      1900,
+      2200
+    ],
+    "games": 200,
+    "movetime": 0.05,
+    "open_plies": 8,
+    "temp": 0.5,
+    "avoid_repetition": true,
+    "workers": 8,
+    "device": "cuda",
+    "precision": "float32",
+    "seed": 0,
+    "max_plies": 400,
+    "threads": 1,
+    "hash_mb": 16,
+    "device_resolved": "cuda:0",
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti"
+  },
+  "stockfish_sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+  "runner_sha256": "6904e5a224baa294b52cee14c0af5a543845fb9de70bdddd6c52d09e7b295606"
+}
